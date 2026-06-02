@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<base href="./">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta charset="utf-8">
+		<title>思考笔记</title>
+		<style type="text/css">
+			body{
+				margin: 0;
+				padding: 0;
+				background-image: url("img/beijing.png");
+				background-repeat: no-repeat;
+				background-size: cover;
+				background-attachment: fixed;
+			}
+			#box{
+				width: 85%;
+				margin-left: 120px;
+				margin-top: 10px;
+				margin-bottom: 90px;
+			}
+			.jiaohu{
+				font-size: 30px;
+				margin-top: 10px;
+			}
+			.xiangmu{
+				width: 1300px;
+				height: 120px;
+				background-color: floralwhite;
+				border-radius: 30px;
+				padding: 30px;
+				font-size: 30px;
+				margin-bottom: 100px;
+				transition-property: all;
+				transition-duration: 1s;
+				transition-timing-function: ease-in;
+				transition-delay: 0.2s;
+			}
+			.sheji{
+				width: 1300px;
+				height: 380px;
+				background-color: floralwhite;
+				border-radius: 30px;
+				padding: 30px;
+				font-size: 30px;
+				margin-bottom: 100px;
+				margin-top: 72px;
+				transition-property: all;
+				transition-duration: 1s;
+				transition-timing-function: ease-in;
+				transition-delay: 0.2s;
+			}
+			.chengguo{
+				width: 1300px;
+				height: 300px;
+				background-color: floralwhite;
+				border-radius: 30px;
+				padding: 30px;
+				font-size: 30px;
+				margin-bottom: 100px;
+				transition-property: all;
+				transition-duration: 1s;
+				transition-timing-function: ease-in;
+				transition-delay: 0.2s;
+			}
+			.fansi{
+				width: 1300px;
+				height: 90px;
+				background-color: floralwhite;
+				border-radius: 30px;
+				padding: 30px;
+				font-size: 30px;
+				margin-bottom: 100px;
+				transition-property: all;
+				transition-duration: 1s;
+				transition-timing-function: ease-in;
+				transition-delay: 0.2s;
+			}
+			.laiyuan{
+				width: 45%;
+				margin-left: 40px;
+				margin-top: -30px;
+				margin-bottom: 15px;
+				flex:1;
+				height:400px;
+				width: 400px;
+				background:white;
+				border-radius:15px;
+				box-shadow:0 5px 15px rgba(0,0,0,.15);
+				overflow:hidden;
+				transition:0.3s;
+			}
+			.laiyuan:hover{
+				transform:translateY(-10px);
+				box-shadow:0 10px 20px rgba(0,0,0,.25);
+			}
+			.caotu{
+				width: 45%;
+				margin-left: 470px;
+				margin-top: -416px;
+				margin-bottom: 20px;
+				flex:1;
+				height:400px;
+				width: 600px;
+				background:white;
+				border-radius:15px;
+				box-shadow:0 5px 15px rgba(0,0,0,.15);
+				overflow:hidden;
+				transition:0.3s;
+			}
+			.caotu:hover{
+				transform:translateY(-10px);
+			    ox-shadow:0 10px 20px rgba(0,0,0,.25);
+			}
+			.ipo{
+				width: 45%;
+				margin-left: 1100px;
+				margin-top: -421px;
+				margin-bottom: 20px;
+				flex:1;
+				height:400px;
+				width: 400px;
+				background:white;
+				border-radius:15px;
+				box-shadow:0 5px 15px rgba(0,0,0,.15);
+				overflow:hidden;
+				transition:0.3s;
+				}
+			.ipo:hover{
+				transform:translateY(-10px);
+				box-shadow:0 10px 20px rgba(0,0,0,.25);
+			}
+			.xiangmu:hover{
+				background-color: pink;
+				border: 3px solid palevioletred;
+				border-radius: 30px;
+			}
+			.sheji:hover{
+				background-color: pink;
+				border: 3px solid palevioletred;
+				border-radius: 30px;
+			}
+			.chengguo:hover{
+				background-color: pink;
+				border: 3px solid palevioletred;
+				border-radius: 30px;
+			}
+			.fansi:hover{
+				background-color: pink;
+				border: 3px solid palevioletred;
+				border-radius: 30px;
+			}
+			@media screen and (max-width:768px){
+				.box{
+					flex-direction: column;
+				}
+				h1{
+					font-size: 20px;
+				}
+				.card{
+					height: 350px;
+				}
+				.pic1,.pic2,.pic3{
+					height: 280px;
+				}
+			}
+			div img{
+					transition: all 1s;
+				}
+			div img:hover{
+					transform: rotate(45deg);
+				}
+		</style>
+		<link href="css/style.css" rel="stylesheet" type="text/css"/>
+	</head>
+	<body>
+		<div>
+		    <ul>
+			   <div class="jiaohu">
+			       <li>思考笔记</li>
+			   </div>
+			      <ul>
+			   <div class="xiangmu">
+				   <li class="font_guanyu">项目背景</li>
+		           <p class="jieshao">
+			本次项目以山东非遗舞狮文化为主题，旨在打造一个年轻化、可商业化的非遗文创IP，解决传统非遗与年轻群体距离感强、传播形式单一的问题。
+		           </p>
+			   </div>
+			   <div class="laiyuan">
+			   <img src="img/laiyuantupian.jpg" alt="" title="海报1" width="400" height="400">
+			   </div>
+			   <div class="caotu">
+			   <img src="img/haibaocaotu.jpg" alt="" title="海报1" width="600" height="400">
+			   </div>
+			   <div class="ipo">
+			   <img src="img/IP.jpg" alt="" title="海报1" width="400" height="400">
+			   </div>
+			   <div class="sheji">
+		             <li class="font_guanyu">设计过程</li>
+					    <ul>
+							<li class="jieshao">灵感调研：</li>
+		    <p class="jieshao">
+			深入了解舞狮文化的起源、纹样与色彩，参考国潮插画、Q版IP设计趋势，确定“可爱少年+舞狮元素”的核心方向。
+		    </p>
+		                    <li class="jieshao">方案迭代：</li>
+		    <p class="jieshao">
+			第一版IP形象过于写实，不符合年轻人审美，于是简化造型，提取舞狮的黄、红配色与虎头帽元素，打造出更具亲和力的Q版形象。
+		    </p>
+		                    <li class="jieshao">AI辅助应用：</li>
+		    <p class="jieshao">
+			使用AI生成多套文创产品场景效果图，快速测试不同应用场景的适配性，再人工优化细节，提升了设计效率。
+	    	</p>
+		                </ul>
+			   </div>
+			   <div class="xiangmu">
+					<li class="font_guanyu">项目成果</li>
+		    <p class="jieshao">
+			完成了IP形象的多角度延展设计，开发了帆布袋、手机壳、手办等10+款文创产品，实现了非遗文化从平面到立体的落地应用。
+		    </p>
+			   </div>
+			   <div class="fansi">
+					<li class="font_guanyu">反思与优化</li>
+		    <p class="jieshao">
+			本次项目在文创产品的跨品类拓展上还有提升空间，后续会尝试更多与交互设计结合的应用形式，让IP形象有更多互动性。
+		    </p>
+			   </div>
+				  </ul>
+		    </ul>
+		</div>
+	</body>
+</html>

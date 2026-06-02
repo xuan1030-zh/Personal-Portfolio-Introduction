@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<base href="./">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta charset="utf-8">
+		<title>精选作品</title>
+		<style type="text/css">
+			body{
+				margin: 0;
+				padding: 0;
+				background-image: url("img/beijing.png");
+				background-repeat: no-repeat;
+				background-size: cover;
+				background-attachment: fixed;
+			}
+			#box{
+				width: 85%;
+				margin-left: 120px;
+				margin-top: 10px;
+				margin-bottom: 90px;
+			}
+			.jiaohu{
+				font-size: 30px;
+				margin-top: 10px;
+			}
+			.zuopin1{
+				width: 1300px;
+				height: 220px;
+				background-color: floralwhite;
+				border-radius: 30px;
+				padding: 30px;
+				font-size: 30px;
+				margin-bottom: 100px;
+				transition-property: all;
+				transition-duration: 1s;
+				transition-timing-function: ease-in;
+				transition-delay: 0.2s;
+			}
+			.zuopin2{
+				width: 1300px;
+				height: 220px;
+				background-color: floralwhite;
+				border-radius: 30px;
+				padding: 30px;
+				font-size: 30px;
+				margin-bottom: 100px;
+				transition-property: all;
+				transition-duration: 1s;
+				transition-timing-function: ease-in;
+				transition-delay: 0.2s;
+			}
+			.zuopin3{
+				width: 1300px;
+				height: 250px;
+				background-color: floralwhite;
+				border-radius: 30px;
+				padding: 30px;
+				font-size: 30px;
+				margin-bottom: 100px;
+				transition-property: all;
+				transition-duration: 1s;
+				transition-timing-function: ease-in;
+				transition-delay: 0.2s;
+			}
+			.tupian{
+				width: 45%;
+				margin-left: 100px;
+				margin-top: 12px;
+				margin-bottom: 20px;
+				height: 600px;
+				width: 400px;
+				flex:1;
+				background:white;
+				border-radius:15px;
+				box-shadow:0 5px 15px rgba(0,0,0,.15);
+				overflow:hidden;
+				transition:0.3s;
+			}
+			.tupian:hover{
+			    transform:translateY(-10px);
+			    box-shadow:0 10px 20px rgba(0,0,0,.25);
+			}
+			.tu{
+				width: 45%;
+				margin-left: 760px;
+				margin-top: -640px;
+				margin-bottom: 20px;
+				height: 600px;
+				width: 400px;
+				flex:1;
+				background:white;
+				border-radius:15px;
+				box-shadow:0 5px 15px rgba(0,0,0,.15);
+				overflow:hidden;
+				transition:0.3s;
+			}
+			.tu:hover{
+			    transform:translateY(-10px);
+			    box-shadow:0 10px 20px rgba(0,0,0,.25);
+			}
+			.biao1{
+				width: 45%;
+				margin-left: 40px;
+				margin-top: -60px;
+				margin-bottom: 200px;
+				flex:1;
+			    height:400px;
+				width: 600px;
+				background:white;
+				border-radius:15px;
+				box-shadow:0 5px 15px rgba(0,0,0,.15);
+				overflow:hidden;
+				transition:0.3s;
+				}
+			.biao1:hover{
+				    transform:translateY(-10px);
+				    box-shadow:0 10px 20px rgba(0,0,0,.25);
+			}
+			.biao2{
+				width: 45%;
+				margin-left: 700px;
+				margin-top: -600px;
+				margin-bottom: 20px;
+			    flex:1;
+			    height:400px;
+			    width: 600px;
+			    background:white;
+			    border-radius:15px;
+			    box-shadow:0 5px 15px rgba(0,0,0,.15);
+			    overflow:hidden;
+			    transition:0.3s;
+			}
+			.biao2:hover{
+			    transform:translateY(-10px);
+			    box-shadow:0 10px 20px rgba(0,0,0,.25);
+			}
+			.ip{
+				width: 45%;
+				margin-left: 100px;
+				margin-top: -60px;
+				margin-bottom: 60px;
+			    flex:1;
+			    height:750px;
+				width: 400px;
+			    background:white;
+			    border-radius:15px;
+			    box-shadow:0 5px 15px rgba(0,0,0,.15);
+			    overflow:hidden;
+			    transition:0.3s;
+			}
+			.ip:hover{
+			    transform:translateY(-10px);
+			    box-shadow:0 10px 20px rgba(0,0,0,.25);
+			}
+			.ipp{
+				width: 45%;
+				margin-left: 760px;
+				margin-top: -810px;
+				margin-bottom: 30px;
+			    flex:1;
+			    height:750px;
+			    width: 400px;
+			    background:white;
+			    border-radius:15px;
+			    box-shadow:0 5px 15px rgba(0,0,0,.15);
+			    overflow:hidden;
+			    transition:0.3s;
+			}
+			.ipp:hover{
+			    transform:translateY(-10px);
+			    box-shadow:0 10px 20px rgba(0,0,0,.25);
+			}
+			.zuopin1:hover{
+				background-color: pink;
+				border: 3px solid palevioletred;
+				border-radius: 30px;
+			}
+			.zuopin2:hover{
+				background-color: pink;
+				border: 3px solid palevioletred;
+				border-radius: 30px;
+			}
+			.zuopin3:hover{
+				background-color: pink;
+				border: 3px solid palevioletred;
+				border-radius: 30px;
+			}
+			@media screen and (max-width:768px){
+				.box{
+					flex-direction: column;
+				}
+				h1{
+					font-size: 20px;
+				}
+				.card{
+					height: 350px;
+				}
+				.pic1,.pic2,.pic3{
+					height: 280px;
+				}
+			}
+			div img{
+					transition: all 1s;
+				}
+			div img:hover{
+					transform: rotate(45deg);
+				}
+		</style>
+		<link href="css/style.css" rel="stylesheet" type="text/css"/>
+	</head>
+	<body>
+		<div id="box">
+		    <ul>
+			   <div class="jiaohu">
+			   <li>精选作品
+			   </div>
+				  <ul>
+					 <div class="tupian">
+					 <img src="img/haibao.png" alt="" title="海报1" width="400" height="600">
+					 </div>
+					 <div class="text">作品1</div>
+					 <div class="tu">
+					 <img src="img/haibaoo.png" alt="" title="海报2" width="400" height="600">
+					 </div>
+					 <div class="zuopin1">
+					 <li class="font_guanyu">作品1</li>
+					    <ul>
+							<li class="jieshao">海报：</li>
+					 <P class="jieshao">
+						这组双主题海报作品，以“传统非遗传承”与“未来科技畅想”为两大核心主题，展现了从传统文化到未来科技的视觉叙事表达，兼具设计美感与主题深度。将非遗舞狮文化与现代海报设计结合，用年轻人易于接受的国潮视觉语言，展现传统文化的生命力，传递对非遗文化传承与发展的思考。以扁平化潮流插画的形式，展现科技进步带来的未来生活图景，传递青年群体对科技发展的期待与对未来的美好向往，兼具潮流审美与时代主题表达。
+					 </P>
+					    </ul>
+					 </div>
+					 <div class="biao1">
+					 <img src="img/biaozhisheji.jpg" alt="" title="标志设计1" width="600" height="400">
+					 </div>
+					 <div class="biao2">
+					 <img src="img/biaozhishejii.jpg" alt="" title="标志设计2" width="600" height="400">
+					 </div>
+					 <div class="zuopin2">
+					 <li class="font_guanyu">作品2</li>
+					    <ul>
+							<li class="jieshao">标志设计：</li>
+					 <P class="jieshao">
+						这组标志设计作品，包含经典品牌标志解析与国风主题原创标志设计两大模块，通过对成熟品牌标志的拆解学习，结合中国传统建筑与纹样元素的原创实践，系统展现了标志设计的逻辑、审美与文化表达。这组作品以“传统元素的现代转译”为核心，将中国古建筑的文化符号，转化为具有商业识别性的标志造型，既保留了传统文化的底蕴，又符合现代标志设计的简洁、易识别、易应用的原则，可适配文旅、文创、国风品牌等多种场景使用。
+					 </P>
+					    </ul>
+					 </div>
+					 <div class="ip">
+					 <img src="img/IPP.jpg" alt="" title="IP设计" width="400" height="750">
+					 </div>
+					 <div class="ipp">
+					 <img src="img/wenchuangsheji.jpg"" title="文创设计" width="400" height="750">
+					 </div>
+					 <div class="zuopin3">
+					 <li class="font_guanyu">作品3</li>
+					    <ul>
+							<li class="jieshao">人工智能与图形设计：</li>
+					 <P class="jieshao">
+						这组《非遗文创IP形象设计——舞狮》作品，是人工智能与图形设计课程的实践成果，以山东非遗舞狮文化为核心，融合AI辅助设计工具与传统视觉设计方法，打造了完整的非遗文创IP及衍生产品体系，实现了传统文化的年轻化、商业化表达。本作品以“AI赋能非遗文化创新”为核心，通过AI图形设计工具+传统IP设计流程的结合，将山东舞狮非遗文化转化为可感知、可传播、可落地的IP形象与文创产品。既探索了人工智能在图形设计领域的高效应用，又以年轻化的设计语言，让传统非遗文化焕发新生，实现了技术、文化与商业的融合创新。
+				 	 </P>
+					    </ul>
+					 </div>
+				  </ul>
+		       </li>
+		    </ul>
+		</div>
+	</body>
+</html>

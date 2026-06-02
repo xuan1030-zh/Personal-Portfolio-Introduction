@@ -1,0 +1,38 @@
+.font_huanying{
+	font-size: 80px;
+	font-family: "微软雅黑";
+	color: palevioletred;
+	text-inden: 2;
+	text-shadow: 2px 2px 3px pink;
+}
+a{
+	font-size: 30px;
+	text-align: center;
+	color: palevioletred;
+}
+.font_laidao{
+	font-size: 45px;
+	font-family: "微软雅黑";
+	color: black;
+}
+.font_guanyu{
+	font-size: 26px;
+	font-family: "微软雅黑";
+	color: black;
+	font-weight: 550;
+}
+.font_shichuan{
+	font-size: 28px;
+	font-family: "微软雅黑";
+	color: darkblue;
+}
+.font_zihao{
+	font-size: 28px;
+	font-family: "微软雅黑";
+	color: black;
+}
+.jieshao{
+	font-size: 24px;
+	font-family: "微软雅黑";
+	color: black;
+}
